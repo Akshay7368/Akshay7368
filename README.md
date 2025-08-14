@@ -1,4 +1,28 @@
-## Hi there 👋
+# Hi there 👋 I'm Akshay Kumar
+
+💻 Data Analyst | 📊 Python | SQL | Power BI | AWS Cloud | Excel |Statistics
+- 🌱 I’m currently learning **Advanced SQL & Data Analytics**
+- 🚀 I’m looking to collaborate on **Data Projects**
+- 🤔 I’m looking for **Data Analyst** Job 
+---
+
+### 📫 Reach me
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_PROFILE_URL) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_GMAIL_ADDRESS)
+
+### Languages and tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,mysql,aws,gcp,git,github"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="40"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" height="40"/>
+</p>
+
+
+### IDE used
+<p align="Left">
+  <img src="https://skillicons.dev/icons?i=vscode,pycharm,mysql,postgres" />
+</p>
 
 <!--
 **Akshay7368/Akshay7368** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
