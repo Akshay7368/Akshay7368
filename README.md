@@ -1,11 +1,20 @@
 # Hi there 👋 I'm Akshay Kumar
 
-💻 Aspiring Data Analyst | 📊 Python | SQL | Power BI | Excel | AWS Cloud | Statistics
- -🚀 Exploring real-world Data Analysis & Visualization projects
- -📘 Continuously learning and building new skills in the Data Analytics domain
- -🤝 Open to collaborate on Data, Business, and Analytics projects
- -🎯 Actively seeking Data Analyst and related opportunities in the IT industry
- -🌱 Checkout my Projects below 👇
+💻 **Aspiring Data Analyst**  
+📊 **Python | SQL | Power BI | Excel | AWS Cloud | Statistics**
+
+---
+
+- 🚀 Exploring real-world **Data Analysis & Visualization projects**  
+- 📘 Continuously learning and building new skills in the **Data Analytics domain**  
+- 🤝 Open to collaborate on **Data, Business, and Analytics projects**  
+- 🎯 Actively seeking **Data Analyst** and related opportunities in the **IT industry**  
+- 🌱 Check out my **Projects** in the repositories here 👇  
+
+---
+
+✨ *“Turning raw data into meaningful insights through analysis, visualization, and storytelling.”*
+
 ---
 
 ### 📫 Reach me
