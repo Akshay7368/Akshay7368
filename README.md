@@ -2,7 +2,6 @@
 
 💻 **Aspiring Data Analyst**  
 📊 **Python | SQL | Power BI | Excel | AWS Cloud | Statistics**
-🌐 Check out my **Data Analytics Portfolio** : https://akshayportfolio.online
 
 
 ---
